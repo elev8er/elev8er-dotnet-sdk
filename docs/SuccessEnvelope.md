@@ -1,0 +1,12 @@
+# Elev8er.PublicApi.Model.SuccessEnvelope
+
+## Properties
+
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**Success** | **bool** |  | 
+**Message** | **string** |  | [optional] 
+**Data** | **Object** |  | [optional] 
+
+[[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
+
